@@ -1,0 +1,215 @@
+
+.gst-settings-page {
+    min-height: 100vh;
+    padding: 35px;
+    background: #101010;
+    color: #fff;
+}
+
+.gst-settings-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.gst-settings-heading h2 {
+    color: #f2cc70;
+    font-size: 27px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.gst-settings-heading p {
+    color: #999;
+    margin: 8px 0 0;
+    font-size: 14px;
+}
+
+.gst-settings-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #f4d477, #a77b20);
+    color: #17120a;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.gst-settings-card {
+    width: 100%;
+    max-width: 700px;
+    background: #191919;
+    border: 1px solid #55451e;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.gst-settings-card-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 25px;
+    background: linear-gradient(120deg, #30240e, #191919);
+    border-bottom: 1px solid #55451e;
+}
+
+.gst-settings-symbol {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #d7b45d;
+    color: #17120a;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.gst-settings-card-header h3 {
+    color: #f2cc70;
+    margin: 0;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.gst-settings-card-header p {
+    color: #aaa;
+    font-size: 13px;
+    margin: 6px 0 0;
+}
+
+.gst-settings-card-body {
+    padding: 30px;
+}
+
+.gst-settings-form-group {
+    margin-bottom: 25px;
+}
+
+.gst-settings-form-group label {
+    display: block;
+    margin-bottom: 12px;
+    color: #e9c66e;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.gst-settings-input-group {
+    display: flex;
+    width: 100%;
+}
+
+.gst-settings-input-group input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px 16px;
+    background: #242424;
+    border: 1px solid #494949;
+    border-radius: 8px 0 0 8px;
+    color: #fff;
+    font-size: 15px;
+    outline: none;
+}
+
+.gst-settings-input-group input:focus {
+    border-color: #d5ad50;
+    box-shadow: 0 0 0 3px rgba(213,173,80,0.12);
+}
+
+.gst-settings-input-group span {
+    padding: 14px 20px;
+    background: #d5ad50;
+    color: #17120a;
+    font-weight: 700;
+    border-radius: 0 8px 8px 0;
+}
+
+.gst-settings-form-group small {
+    display: block;
+    margin-top: 9px;
+    color: #888;
+    font-size: 12px;
+}
+
+.gst-settings-submit {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #f4d477, #bd8e2c);
+    color: #17120a;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.gst-settings-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 18px rgba(212,169,65,0.25);
+}
+
+.gst-settings-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.gst-settings-note {
+    padding: 17px 25px;
+    border-top: 1px solid #383838;
+    color: #999;
+    font-size: 12px;
+}
+
+.gst-settings-note span {
+    color: #e9c66e;
+    margin-right: 8px;
+}
+
+.gst-settings-error {
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 7px;
+    background: #4a2020;
+    color: #ffb5b5;
+    display: flex;
+    justify-content: space-between;
+}
+
+.gst-settings-error button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.gst-settings-loading {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #101010;
+    color: #e9c66e;
+    font-size: 18px;
+}
+
+@media (max-width: 768px) {
+    .gst-settings-page {
+        padding: 18px;
+    }
+
+    .gst-settings-card-body {
+        padding: 20px;
+    }
+
+    .gst-settings-heading h2 {
+        font-size: 23px;
+    }
+}

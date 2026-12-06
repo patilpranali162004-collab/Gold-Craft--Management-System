@@ -1,0 +1,324 @@
+
+/* GOLDCRAFT - LUXURY WELCOME PAGE */
+
+.welcome-page {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f2eee3;
+  color: #123b2d;
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+}
+
+/* HERO SECTION */
+
+.welcome-hero {
+  min-height: 410px;
+  padding: 50px;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 25px;
+  background: linear-gradient(125deg, #dce9dc, #f4e5c2);
+  border: 1px solid #c6aa65;
+  border-radius: 22px;
+  box-shadow: 0 12px 35px rgba(38, 54, 39, 0.10);
+}
+
+.welcome-content {
+  max-width: 620px;
+}
+
+.welcome-tag {
+  display: inline-block;
+  padding: 10px 17px;
+  background: #174c39;
+  color: #ffe19a;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.welcome-content h1 {
+  margin: 25px 0 18px;
+  color: #103d2e;
+  font-size: clamp(34px, 4.2vw, 54px);
+  line-height: 1.18;
+  font-weight: 900;
+}
+
+.welcome-content h1 span {
+  display: block;
+  color: #a87518;
+  font-weight: 900;
+}
+
+.welcome-content p {
+  max-width: 500px;
+  color: #435e50;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.9;
+}
+
+/* BUTTONS */
+
+.welcome-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.welcome-primary-btn,
+.welcome-secondary-btn {
+  display: inline-block;
+  padding: 15px 23px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.welcome-primary-btn {
+  background: #124c37;
+  color: #ffffff;
+  border: 1px solid #124c37;
+  box-shadow: 0 5px 15px rgba(18, 76, 55, 0.18);
+}
+
+.welcome-primary-btn span {
+  margin-left: 10px;
+}
+
+.welcome-primary-btn:hover {
+  background: #a87518;
+  border-color: #a87518;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+.welcome-secondary-btn {
+  border: 2px solid #174c39;
+  color: #174c39;
+  background: transparent;
+}
+
+.welcome-secondary-btn:hover {
+  background: #174c39;
+  color: #ffffff;
+}
+
+/* GOLD VISUAL */
+
+.welcome-visual {
+  min-height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.welcome-circle {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(157, 109, 20, 0.65);
+}
+
+.circle-one {
+  width: 260px;
+  height: 260px;
+}
+
+.circle-two {
+  width: 205px;
+  height: 205px;
+  border-style: dashed;
+}
+
+.welcome-gold-symbol {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(145deg, #ffe9a3, #c18b25);
+  border: 9px solid #fff9e9;
+  box-shadow: 0 15px 40px rgba(91, 67, 19, 0.30);
+  z-index: 1;
+}
+
+.welcome-gold-symbol span {
+  color: #174531;
+  font-size: 54px;
+  font-weight: 900;
+}
+
+.welcome-gold-symbol small {
+  color: #49340e;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 900;
+}
+
+.welcome-floating-card {
+  position: absolute;
+  right: -5px;
+  bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px 19px;
+  background: #ffffff;
+  border: 1px solid #d5bd80;
+  border-radius: 12px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.12);
+  z-index: 2;
+}
+
+.welcome-floating-card > span {
+  font-size: 28px;
+  color: #b27c17;
+}
+
+.welcome-floating-card strong,
+.welcome-floating-card small {
+  display: block;
+}
+
+.welcome-floating-card strong {
+  color: #174531;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.welcome-floating-card small {
+  color: #68766c;
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+/* FEATURE CARDS */
+
+.welcome-features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.welcome-feature-card {
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #ded2b6;
+  border-bottom: 4px solid #b58a32;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  box-shadow: 0 7px 22px rgba(35, 54, 39, 0.06);
+}
+
+.welcome-feature-card:hover {
+  transform: translateY(-7px);
+  border-bottom-color: #174c39;
+  box-shadow: 0 15px 30px rgba(35, 54, 39, 0.13);
+}
+
+.feature-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  background: #174c39;
+  color: #f5d47c;
+  font-size: 29px;
+  font-weight: 800;
+}
+
+.welcome-feature-card h3 {
+  margin: 19px 0 10px;
+  color: #174531;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.welcome-feature-card p {
+  margin: 0;
+  color: #596d60;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+/* FOOTER */
+
+.welcome-bottom {
+  margin-top: 30px;
+  padding: 15px;
+  text-align: center;
+  color: #52685a;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.welcome-bottom span {
+  color: #a87518;
+  margin-right: 7px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 992px) {
+  .welcome-hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .welcome-content {
+    margin: auto;
+  }
+
+  .welcome-content p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .welcome-buttons {
+    justify-content: center;
+  }
+
+  .welcome-visual {
+    min-height: 280px;
+  }
+
+  .welcome-floating-card {
+    right: 10%;
+  }
+}
+
+@media (max-width: 650px) {
+  .welcome-page {
+    padding: 15px;
+  }
+
+  .welcome-hero {
+    padding: 30px 18px;
+  }
+
+  .welcome-features {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome-content h1 {
+    font-size: 32px;
+  }
+
+  .welcome-floating-card {
+    right: 0;
+  }
+}

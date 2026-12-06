@@ -1,0 +1,274 @@
+
+.sell-stocks-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px;
+    color: #f5f5f5;
+}
+
+.sell-page-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+}
+
+.sell-eyebrow {
+    color: #d4af37;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.sell-page-heading h1 {
+    color: #f5d76e;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 8px 0;
+}
+
+.sell-page-heading p {
+    color: #aaa;
+    margin: 0;
+    font-size: 14px;
+}
+
+.sell-heading-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(212, 175, 55, 0.12);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    color: #f5d76e;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.sell-stock-card {
+    background: #171717;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+.sell-card-header {
+    padding: 23px 28px;
+    background: linear-gradient(120deg, #242017, #171717);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sell-card-header h2 {
+    color: #f5d76e;
+    font-size: 21px;
+    margin: 0 0 7px;
+    font-weight: 700;
+}
+
+.sell-card-header p {
+    color: #aaa;
+    font-size: 13px;
+    margin: 0;
+}
+
+.sell-card-icon {
+    color: #d4af37;
+    font-size: 30px;
+}
+
+.sell-stock-form {
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 21px;
+}
+
+.sell-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    flex: 1;
+    min-width: 0;
+}
+
+.sell-form-group label {
+    color: #e6d6a0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.sell-form-group input,
+.sell-form-group select {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 46px;
+    padding: 12px 14px;
+    background: #242424;
+    color: #fff;
+    border: 1px solid #48433a;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.sell-form-group select option {
+    background: #242424;
+    color: #fff;
+}
+
+.sell-form-group input:focus,
+.sell-form-group select:focus {
+    border-color: #d4af37;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.12);
+}
+
+.sell-form-group input[readonly] {
+    color: #f5d76e;
+    cursor: not-allowed;
+}
+
+.sell-form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.sell-input-group {
+    display: flex;
+    align-items: stretch;
+}
+
+.sell-input-group input {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    flex: 1;
+    min-width: 0;
+}
+
+.sell-input-group span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 65px;
+    padding: 0 12px;
+    background: #39301c;
+    border: 1px solid #8c712d;
+    border-left: none;
+    border-radius: 0 8px 8px 0;
+    color: #f5d76e;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.sell-total-box {
+    padding: 19px 22px;
+    background: linear-gradient(120deg, #302714, #211d15);
+    border: 1px solid #8c712d;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.sell-total-box div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.sell-total-box span {
+    color: #f5d76e;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.sell-total-box small {
+    color: #aaa;
+    font-size: 11px;
+}
+
+.sell-total-box strong {
+    color: #f5d76e;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.sell-submit-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(120deg, #b38b25, #f5d76e);
+    color: #17130a;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sell-submit-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(212, 175, 55, 0.25);
+}
+
+.sell-submit-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.sell-form-note {
+    text-align: center;
+    color: #888;
+    font-size: 12px;
+    padding: 0 15px 20px;
+    margin: 0;
+}
+
+.sell-loading {
+    padding: 50px;
+    text-align: center;
+    color: #f5d76e;
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+    .sell-stocks-container {
+        padding: 18px;
+    }
+
+    .sell-form-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .sell-stock-form {
+        padding: 20px;
+    }
+
+    .sell-card-header {
+        padding: 20px;
+    }
+
+    .sell-page-heading h1 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .sell-total-box {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .sell-total-box strong {
+        font-size: 21px;
+    }
+}

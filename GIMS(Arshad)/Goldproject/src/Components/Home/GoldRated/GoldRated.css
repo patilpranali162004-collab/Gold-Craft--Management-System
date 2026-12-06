@@ -1,0 +1,243 @@
+
+.gold-rates-page {
+    min-height: 100vh;
+    padding: 35px;
+    background: #101010;
+    color: #fff;
+}
+
+.gold-rates-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.gold-rates-heading h2 {
+    color: #f2cc70;
+    font-size: 27px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.gold-rates-heading p {
+    color: #999;
+    margin: 8px 0 0;
+    font-size: 14px;
+}
+
+.gold-rates-heading-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #f4d477, #a77b20);
+    color: #17120a;
+    font-size: 28px;
+}
+
+.gold-rates-card {
+    width: 100%;
+    max-width: 850px;
+    background: #191919;
+    border: 1px solid #55451e;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.gold-rates-card-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 25px;
+    background: linear-gradient(120deg, #30240e, #191919);
+    border-bottom: 1px solid #55451e;
+}
+
+.gold-rates-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #d7b45d;
+    color: #17120a;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.gold-rates-card-header h3 {
+    color: #f2cc70;
+    margin: 0;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.gold-rates-card-header p {
+    color: #aaa;
+    font-size: 13px;
+    margin: 6px 0 0;
+}
+
+.gold-rates-card-body {
+    padding: 30px;
+}
+
+.gold-rates-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.gold-rate-item {
+    padding: 20px;
+    background: #222;
+    border: 1px solid #393939;
+    border-radius: 11px;
+    transition: 0.25s;
+}
+
+.gold-rate-item:hover {
+    border-color: #b9943e;
+    transform: translateY(-2px);
+}
+
+.gold-rate-item-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 13px;
+}
+
+.gold-rate-item-heading label {
+    color: #e9c66e;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.gold-rate-item-heading span {
+    color: #888;
+    font-size: 11px;
+}
+
+.gold-rate-input {
+    display: flex;
+    align-items: center;
+}
+
+.gold-rate-input span {
+    padding: 13px 16px;
+    background: #d5ad50;
+    color: #17120a;
+    font-weight: 700;
+    border-radius: 8px 0 0 8px;
+}
+
+.gold-rate-input input {
+    width: 100%;
+    min-width: 0;
+    padding: 13px;
+    background: #191919;
+    border: 1px solid #494949;
+    border-radius: 0 8px 8px 0;
+    color: #fff;
+    font-size: 15px;
+    outline: none;
+}
+
+.gold-rate-input input:focus {
+    border-color: #d5ad50;
+}
+
+.gold-rate-item small {
+    display: block;
+    margin-top: 10px;
+    color: #888;
+    font-size: 11px;
+}
+
+.gold-rates-submit {
+    width: 100%;
+    margin-top: 28px;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #f4d477, #bd8e2c);
+    color: #17120a;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.gold-rates-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 18px rgba(212,169,65,0.25);
+}
+
+.gold-rates-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.gold-rates-note {
+    padding: 17px 25px;
+    border-top: 1px solid #383838;
+    color: #999;
+    font-size: 12px;
+}
+
+.gold-rates-note span {
+    color: #e9c66e;
+    margin-right: 8px;
+}
+
+.gold-rates-error {
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 7px;
+    background: #4a2020;
+    color: #ffb5b5;
+    display: flex;
+    justify-content: space-between;
+}
+
+.gold-rates-error button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.gold-rates-loading {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #101010;
+    color: #e9c66e;
+    font-size: 18px;
+}
+
+@media (max-width: 768px) {
+    .gold-rates-page {
+        padding: 18px;
+    }
+
+    .gold-rates-card-body {
+        padding: 20px;
+    }
+
+    .gold-rates-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gold-rates-heading h2 {
+        font-size: 23px;
+    }
+}

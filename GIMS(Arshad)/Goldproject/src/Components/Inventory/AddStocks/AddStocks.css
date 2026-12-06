@@ -1,0 +1,311 @@
+
+/* ADD STOCK PAGE */
+
+.add-stock-container {
+    margin-left: 265px;
+    width: calc(100% - 265px);
+    min-height: 100vh;
+    padding: 35px;
+    background: #111111;
+    color: #ffffff;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Welcome Section */
+
+.stock-welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    margin-bottom: 30px;
+    border: 1px solid #514321;
+    border-radius: 16px;
+    background: linear-gradient(120deg, #282216, #181818);
+}
+
+.stock-label {
+    color: #d4af37;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.stock-welcome h1 {
+    color: #f5d76e;
+    font-size: 29px;
+    margin: 12px 0;
+}
+
+.stock-welcome p {
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+.stock-main-icon {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(212, 175, 55, 0.13);
+    border-radius: 16px;
+}
+
+.stock-main-icon i {
+    color: #d4af37;
+    font-size: 34px;
+}
+
+/* Stock Card */
+
+.stock-card {
+    max-width: 850px;
+    margin: 0 auto;
+    background: #1d1d1d;
+    border: 1px solid #393329;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.stock-card-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 25px;
+    background: linear-gradient(100deg, #302817, #201d17);
+    border-bottom: 1px solid #514321;
+}
+
+.stock-header-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: rgba(212, 175, 55, 0.15);
+}
+
+.stock-header-icon i {
+    color: #d4af37;
+    font-size: 22px;
+}
+
+.stock-card-header h2 {
+    color: #f5d76e;
+    font-size: 20px;
+    margin-bottom: 7px;
+}
+
+.stock-card-header p {
+    color: #aaaaaa;
+    font-size: 13px;
+}
+
+/* Form */
+
+.stock-card-body {
+    padding: 30px;
+}
+
+.stock-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.stock-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    flex: 1;
+}
+
+.stock-form-group label {
+    color: #e5d49a;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.stock-form-group label i {
+    color: #d4af37;
+    margin-right: 9px;
+}
+
+.stock-form-group select,
+.stock-form-group input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #494235;
+    border-radius: 8px;
+    background: #151515;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+.stock-form-group select:focus,
+.stock-form-group input:focus {
+    border-color: #d4af37;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.10);
+}
+
+.stock-form-group select option {
+    background: #1d1d1d;
+    color: #ffffff;
+}
+
+.stock-form-group input::placeholder {
+    color: #777777;
+}
+
+.stock-form-group input[readonly] {
+    background: #25231e;
+    color: #f5d76e;
+    cursor: not-allowed;
+}
+
+.stock-form-group small {
+    color: #d4af37;
+    font-size: 11px;
+}
+
+/* Two Column Row */
+
+.stock-form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.stock-input-group {
+    display: flex;
+    align-items: stretch;
+}
+
+.stock-input-group input {
+    flex: 1;
+    min-width: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.stock-input-group span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 65px;
+    padding: 0 12px;
+    background: #302817;
+    border: 1px solid #514321;
+    border-left: none;
+    border-radius: 0 8px 8px 0;
+    color: #f5d76e;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Submit Button */
+
+.submit-btn-add {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    margin-top: 8px;
+    background: linear-gradient(100deg, #d4af37, #f5d76e);
+    color: #111111;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.submit-btn-add:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(212, 175, 55, 0.20);
+}
+
+.submit-btn-add:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Note */
+
+.stock-form-note {
+    margin-top: 22px;
+    text-align: center;
+    color: #999999;
+    font-size: 12px;
+}
+
+.stock-form-note i {
+    color: #d4af37;
+    margin-right: 8px;
+}
+
+/* Footer */
+
+.stock-footer {
+    max-width: 850px;
+    margin: 30px auto 0;
+    padding: 18px;
+    border-top: 1px solid #383020;
+    text-align: center;
+    color: #888888;
+    font-size: 12px;
+}
+
+.stock-footer i {
+    color: #d4af37;
+    margin-right: 8px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .add-stock-container {
+        margin-left: 0;
+        width: 100%;
+        padding: 75px 18px 25px;
+    }
+
+    .stock-welcome h1 {
+        font-size: 23px;
+    }
+
+    .stock-main-icon {
+        width: 55px;
+        height: 55px;
+    }
+
+    .stock-main-icon i {
+        font-size: 25px;
+    }
+
+    .stock-card-body {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 550px) {
+    .stock-form-row {
+        flex-direction: column;
+    }
+
+    .stock-main-icon {
+        display: none;
+    }
+
+    .stock-card-header {
+        padding: 18px;
+    }
+}

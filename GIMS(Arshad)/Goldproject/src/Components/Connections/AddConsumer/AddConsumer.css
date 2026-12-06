@@ -1,0 +1,210 @@
+
+.consumer-container {
+    width: 100%;
+    padding: 25px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background: transparent;
+    color: #f5f5f5;
+}
+
+.consumer-card {
+    width: 100%;
+    max-width: 850px;
+    overflow: hidden;
+    background: #191919;
+    border: 1px solid #665321;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+}
+
+.consumer-card-header {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 25px 30px;
+    background: linear-gradient(135deg, #302819, #171717);
+    border-bottom: 1px solid #665321;
+}
+
+.consumer-header-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: #3a3018;
+    color: #e5c45b;
+    font-size: 30px;
+}
+
+.consumer-card-header p {
+    color: #d4af37;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 0 0 6px;
+}
+
+.consumer-card-header h2 {
+    color: #f5d76e;
+    font-size: 25px;
+    margin: 0 0 5px;
+}
+
+.consumer-card-header span {
+    color: #aaa;
+    font-size: 13px;
+}
+
+.consumer-card-body {
+    padding: 30px;
+}
+
+.consumer-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.consumer-form-section {
+    padding-bottom: 12px;
+    border-bottom: 1px solid #38312a;
+}
+
+.consumer-form-section h3 {
+    color: #f5d76e;
+    font-size: 17px;
+    margin: 0 0 5px;
+}
+
+.consumer-form-section p {
+    color: #999;
+    font-size: 12px;
+    margin: 0;
+}
+
+.consumer-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    flex: 1;
+    min-width: 0;
+}
+
+.consumer-form-group label {
+    color: #e5c45b;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.consumer-form-group input,
+.consumer-form-group textarea,
+.consumer-form-group select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    background: #101010;
+    color: #eee;
+    border: 1px solid #665321;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.consumer-form-group input:focus,
+.consumer-form-group textarea:focus,
+.consumer-form-group select:focus {
+    border-color: #e5c45b;
+    box-shadow: 0 0 8px rgba(229, 196, 91, 0.2);
+}
+
+.consumer-form-group input::placeholder,
+.consumer-form-group textarea::placeholder {
+    color: #777;
+}
+
+.consumer-form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.consumer-form-group select option {
+    background: #191919;
+    color: white;
+}
+
+.consumer-form-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.consumer-submit-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 8px;
+    background: linear-gradient(135deg, #d4af37, #a78325);
+    color: #111;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.consumer-submit-btn:hover {
+    background: #f5d76e;
+    transform: translateY(-2px);
+}
+
+.consumer-submit-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.consumer-form-note {
+    text-align: center;
+    color: #999;
+    font-size: 12px;
+    margin: 20px 0 0;
+}
+
+@media (max-width: 768px) {
+    .consumer-card-body {
+        padding: 20px;
+    }
+
+    .consumer-form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .consumer-container {
+        padding: 15px 5px;
+    }
+
+    .consumer-card-header {
+        padding: 20px 15px;
+    }
+
+    .consumer-card-header h2 {
+        font-size: 20px;
+    }
+
+    .consumer-header-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 25px;
+    }
+
+    .consumer-card-body {
+        padding: 18px 15px;
+    }
+}

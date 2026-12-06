@@ -1,0 +1,328 @@
+
+.goldcraft-register-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+  background: radial-gradient(circle at top, #29200d, #101713 55%, #080b09);
+  font-family: "Poppins", sans-serif;
+}
+
+.register-decoration {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  border: 1px solid rgba(221, 183, 91, 0.15);
+}
+
+.register-decoration-one {
+  width: 300px;
+  height: 300px;
+  top: -120px;
+  left: -100px;
+}
+
+.register-decoration-two {
+  width: 400px;
+  height: 400px;
+  bottom: -200px;
+  right: -150px;
+}
+
+.goldcraft-register-card {
+  width: 100%;
+  max-width: 470px;
+  padding: 35px 38px 25px;
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  background: linear-gradient(145deg, #202820, #111814);
+  border: 1px solid #80652d;
+  border-radius: 20px;
+  box-shadow: 0 15px 55px rgba(0, 0, 0, 0.65);
+  animation: registerAppear 0.7s ease;
+}
+
+@keyframes registerAppear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.register-brand {
+  text-align: center;
+}
+
+.register-brand-logo {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 17px;
+  background: linear-gradient(135deg, #f5dc91, #b58a32);
+  box-shadow: 0 5px 22px rgba(213, 173, 80, 0.25);
+  transform: rotate(-5deg);
+}
+
+.register-brand-logo span {
+  color: #17120a;
+  font-size: 39px;
+  font-weight: 800;
+  transform: rotate(5deg);
+}
+
+.register-brand h1 {
+  margin: 0;
+  color: #edce7b;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 5px;
+}
+
+.register-brand p {
+  margin-top: 6px;
+  color: #aaa;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.register-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.register-divider span {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #96752d);
+}
+
+.register-divider span:last-child {
+  background: linear-gradient(to left, transparent, #96752d);
+}
+
+.register-divider i {
+  color: #e9c66e;
+  font-size: 17px;
+  font-style: normal;
+}
+
+.register-welcome {
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+.register-welcome h2 {
+  margin: 0 0 7px;
+  color: #fff;
+  font-size: 22px;
+}
+
+.register-welcome p {
+  margin: 0;
+  color: #aaa;
+  font-size: 11px;
+}
+
+.register-input-group {
+  margin-bottom: 15px;
+}
+
+.register-input-group label {
+  display: block;
+  margin-bottom: 7px;
+  color: #e6c875;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.register-input-box {
+  display: flex;
+  align-items: center;
+  height: 45px;
+  padding: 0 12px;
+  background: #101713;
+  border: 1px solid #444b43;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.register-input-box:focus-within {
+  border-color: #d5ad50;
+  box-shadow: 0 0 0 3px rgba(213, 173, 80, 0.1);
+}
+
+.register-input-box > span {
+  margin-right: 10px;
+  color: #d5ad50;
+  font-size: 16px;
+}
+
+.register-input-box input {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 12px;
+}
+
+.register-input-box input::placeholder {
+  color: #777;
+}
+
+.register-password-toggle {
+  padding: 5px;
+  background: transparent;
+  border: none;
+  color: #e5c36b;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.password-strength {
+  margin-top: 7px;
+}
+
+.strength-bars {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 4px;
+}
+
+.strength-bars span {
+  height: 4px;
+  flex: 1;
+  border-radius: 5px;
+  background: #414141;
+}
+
+.strength-bars .strength-active {
+  background: #b58a32;
+}
+
+.strength-bars .strength-1 {
+  background: #e05c5c;
+}
+
+.strength-bars .strength-2 {
+  background: #e0a34b;
+}
+
+.strength-bars .strength-3 {
+  background: #d8c05b;
+}
+
+.strength-bars .strength-4 {
+  background: #54b879;
+}
+
+.password-strength small {
+  color: #999;
+  font-size: 10px;
+}
+
+.register-error {
+  padding: 10px;
+  margin: 12px 0;
+  border: 1px solid #853e3e;
+  border-radius: 7px;
+  background: #351b1b;
+  color: #ffb5b5;
+  font-size: 12px;
+}
+
+.goldcraft-register-btn {
+  width: 100%;
+  height: 48px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #f3d681, #b88b32);
+  color: #17120a;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.goldcraft-register-btn:hover {
+  background: linear-gradient(135deg, #ffe7a0, #d0a344);
+  transform: translateY(-2px);
+  box-shadow: 0 7px 20px rgba(213, 173, 80, 0.2);
+}
+
+.goldcraft-register-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.register-login {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.register-login p {
+  color: #aaa;
+  font-size: 11px;
+}
+
+.register-login a {
+  color: #e9c66e;
+  font-weight: 700;
+  text-decoration: none;
+  margin-left: 4px;
+}
+
+.register-login a:hover {
+  color: #ffe5a0;
+  text-decoration: underline;
+}
+
+.register-footer {
+  margin-top: 22px;
+  padding-top: 15px;
+  border-top: 1px solid #333;
+  color: #777;
+  text-align: center;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.register-footer span {
+  color: #e9c66e;
+  margin-right: 5px;
+}
+
+@media (max-width: 480px) {
+  .goldcraft-register-card {
+    padding: 28px 20px 22px;
+  }
+
+  .register-brand h1 {
+    font-size: 22px;
+  }
+
+  .register-welcome h2 {
+    font-size: 20px;
+  }
+}

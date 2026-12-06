@@ -1,0 +1,284 @@
+
+/* Main Layout */
+.layout-container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background: #111814;
+}
+
+/* Sidebar Wrapper */
+.dashboard {
+  width: 250px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  overflow-y: auto;
+  z-index: 1000;
+  transition: transform 0.3s ease-in-out;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+  margin-left: 250px;
+  padding: 30px 40px 30px 45px;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  background: #111814;
+}
+
+/* Mobile Menu Button */
+.mobile-menu-btn {
+  display: none;
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  z-index: 1100;
+  background: #d9aa3d;
+  color: #101b17;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 13px;
+  cursor: pointer;
+}
+
+/* Responsive */
+
+/* =====================================
+   GOLDCRAFT ROYAL CURTAIN INTRO
+===================================== */
+
+.welcome-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #080907;
+}
+
+/* Velvet Curtains */
+
+.curtain {
+  position: absolute;
+  top: 0;
+  width: 50.5%;
+  height: 100%;
+  z-index: 2;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.22) 0px,
+      transparent 20px,
+      rgba(255, 220, 130, 0.07) 40px,
+      rgba(0, 0, 0, 0.18) 60px
+    ),
+    linear-gradient(
+      90deg,
+      #21140c,
+      #70471c,
+      #35200f,
+      #8c6428,
+      #28170c
+    );
+
+  box-shadow:
+    inset 0 0 50px rgba(0, 0, 0, 0.8),
+    0 0 30px rgba(212, 175, 55, 0.15);
+
+  transition: transform 1.8s cubic-bezier(0.77, 0, 0.18, 1);
+}
+
+.curtain-left {
+  left: 0;
+  border-right: 3px solid #d4af37;
+}
+
+.curtain-right {
+  right: 0;
+  border-left: 3px solid #d4af37;
+}
+
+/* Gold curtain top border */
+
+.welcome-intro::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 12px;
+  z-index: 4;
+  background: linear-gradient(
+    90deg,
+    #755016,
+    #ffe7a0,
+    #bd9135,
+    #ffe7a0,
+    #755016
+  );
+}
+
+/* Open Curtains */
+
+.welcome-intro.opening .curtain-left,
+.welcome-intro.welcome .curtain-left,
+.welcome-intro.closing .curtain-left {
+  transform: translateX(-100%);
+}
+
+.welcome-intro.opening .curtain-right,
+.welcome-intro.welcome .curtain-right,
+.welcome-intro.closing .curtain-right {
+  transform: translateX(100%);
+}
+
+/* Welcome Text */
+
+.welcome-intro-content {
+  position: relative;
+  z-index: 3;
+  width: 90%;
+  text-align: center;
+  opacity: 0;
+  transform: scale(0.8) translateY(20px);
+  transition: all 1s ease;
+  pointer-events: none;
+}
+
+.welcome-intro.welcome .welcome-intro-content {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+
+.welcome-star {
+  color: #f5d76e;
+  font-size: 40px;
+  margin-bottom: 20px;
+  animation: royalStar 2s infinite ease-in-out;
+}
+
+.welcome-intro-content p {
+  color: #d4af37;
+  font-size: 11px;
+  letter-spacing: 5px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.welcome-intro-content h1 {
+  color: #ffffff;
+  font-size: 25px;
+  letter-spacing: 8px;
+  margin: 0 0 10px;
+}
+
+.welcome-intro-content h2 {
+  font-size: clamp(38px, 7vw, 75px);
+  font-weight: 800;
+  letter-spacing: 9px;
+  margin: 0;
+  background: linear-gradient(
+    120deg,
+    #9e7427,
+    #fff1ad,
+    #d4af37,
+    #fff0a3
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 30px rgba(212, 175, 55, 0.15);
+}
+
+.welcome-gold-divider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  color: #f5d76e;
+  font-size: 22px;
+  margin: 20px 0;
+}
+
+.welcome-gold-divider span {
+  display: block;
+  width: 75px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #d4af37
+  );
+}
+
+.welcome-gold-divider span:last-child {
+  transform: rotate(180deg);
+}
+
+.welcome-intro-content h3 {
+  color: #c9b98e;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+
+@keyframes royalStar {
+  0%, 100% {
+    transform: rotate(0deg) scale(1);
+    opacity: 0.7;
+  }
+
+  50% {
+    transform: rotate(180deg) scale(1.3);
+    opacity: 1;
+  }
+}
+
+/* Fade Out */
+
+.welcome-intro.closing {
+  opacity: 0;
+  transition: opacity 0.8s ease;
+  pointer-events: none;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .welcome-intro-content h1 {
+    font-size: 18px;
+    letter-spacing: 5px;
+  }
+
+  .welcome-intro-content h2 {
+    letter-spacing: 4px;
+  }
+
+  .welcome-intro-content p {
+    font-size: 9px;
+    letter-spacing: 3px;
+  }
+
+  .welcome-intro-content h3 {
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .curtain,
+  .welcome-intro,
+  .welcome-intro-content {
+    transition-duration: 0.01ms !important;
+  }
+
+  .welcome-star {
+    animation: none;
+  }
+}

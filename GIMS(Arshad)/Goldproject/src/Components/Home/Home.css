@@ -1,0 +1,592 @@
+
+/* =================================
+   GOLDCRAFT HOME DASHBOARD
+================================= */
+
+.home-container {
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  width: 100%;
+  min-height: 100vh;
+  padding: 25px;
+  box-sizing: border-box;
+  background: #111111;
+  color: #ffffff;
+  isolation: isolate;
+}
+
+/* Background Particles */
+
+.gold-particles {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.gold-particles span {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  background: #d4af37;
+  border-radius: 50%;
+  opacity: 0.4;
+  box-shadow: 0 0 12px #d4af37;
+  animation: particleFloat 8s infinite ease-in-out;
+}
+
+.gold-particles span:nth-child(1) {
+  top: 12%;
+  left: 10%;
+}
+
+.gold-particles span:nth-child(2) {
+  top: 35%;
+  left: 85%;
+  animation-delay: 1s;
+}
+
+.gold-particles span:nth-child(3) {
+  top: 70%;
+  left: 20%;
+  animation-delay: 2s;
+}
+
+.gold-particles span:nth-child(4) {
+  top: 85%;
+  left: 75%;
+  animation-delay: 3s;
+}
+
+.gold-particles span:nth-child(5) {
+  top: 20%;
+  left: 55%;
+  animation-delay: 1.5s;
+}
+
+.gold-particles span:nth-child(6) {
+  top: 55%;
+  left: 95%;
+  animation-delay: 2.5s;
+}
+
+.gold-particles span:nth-child(7) {
+  top: 90%;
+  left: 45%;
+  animation-delay: 4s;
+}
+
+.gold-particles span:nth-child(8) {
+  top: 45%;
+  left: 5%;
+  animation-delay: 3.5s;
+}
+
+@keyframes particleFloat {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+    opacity: 0.2;
+  }
+
+  50% {
+    transform: translateY(-35px) scale(1.8);
+    opacity: 0.8;
+  }
+}
+
+/* =================================
+   WELCOME SECTION
+================================= */
+
+.welcome-section {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 260px;
+  background: linear-gradient(
+    115deg,
+    #292216,
+    #1b1a16,
+    #171717
+  );
+  border: 1px solid #675326;
+  border-radius: 20px;
+  padding: 35px 40px;
+  margin-bottom: 45px;
+  overflow: hidden;
+  animation: welcomeAppear 0.8s ease;
+  box-shadow: 0 10px 35px rgba(212, 175, 55, 0.08);
+}
+
+.welcome-section::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  right: 12%;
+  top: -180px;
+  border-radius: 50%;
+  background: rgba(212, 175, 55, 0.09);
+  filter: blur(30px);
+}
+
+@keyframes welcomeAppear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.welcome-content {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+}
+
+.welcome-label {
+  color: #d4af37;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.welcome-section h1 {
+  color: #ffffff;
+  font-size: 32px;
+  margin: 15px 0;
+  line-height: 1.3;
+}
+
+.welcome-section h1 span {
+  color: #f5d76e;
+}
+
+.welcome-section p {
+  color: #bcbcbc;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+/* Explore Button */
+
+.explore-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  border-radius: 7px;
+  background: linear-gradient(120deg, #d4af37, #f5d76e);
+  color: #111111;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.explore-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+  color: #111111;
+}
+
+/* =================================
+   FLOATING GOLD ILLUSTRATION
+================================= */
+
+.gold-illustration {
+  position: relative;
+  width: 230px;
+  height: 190px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.main-gold-icon {
+  width: 115px;
+  height: 115px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 30% 30%,
+    #fff2a8,
+    #d4af37 45%,
+    #8e6816
+  );
+  color: #49360d;
+  font-size: 55px;
+  box-shadow:
+    0 0 25px rgba(212, 175, 55, 0.4),
+    inset 0 0 15px rgba(255, 255, 255, 0.4);
+  animation: gemFloat 3s ease-in-out infinite;
+  z-index: 2;
+}
+
+@keyframes gemFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(-5deg);
+  }
+
+  50% {
+    transform: translateY(-15px) rotate(5deg);
+  }
+}
+
+.floating-coin {
+  position: absolute;
+  color: #f5d76e;
+  font-size: 30px;
+  filter: drop-shadow(0 0 8px rgba(212, 175, 55, 0.5));
+}
+
+.coin-one {
+  top: 10px;
+  left: 15px;
+  animation: coinMove 4s infinite ease-in-out;
+}
+
+.coin-two {
+  bottom: 15px;
+  right: 5px;
+  font-size: 38px;
+  animation: coinMove 3.5s infinite ease-in-out 0.5s;
+}
+
+.coin-three {
+  top: 25px;
+  right: 15px;
+  font-size: 20px;
+  animation: coinMove 4.5s infinite ease-in-out 1s;
+}
+
+@keyframes coinMove {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-22px) rotate(25deg);
+  }
+}
+
+.gold-glow {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  background: #d4af37;
+  opacity: 0.12;
+  filter: blur(45px);
+  border-radius: 50%;
+}
+
+/* =================================
+   DASHBOARD HEADING
+================================= */
+
+.dashboard-heading {
+  margin-bottom: 25px;
+}
+
+.section-label {
+  color: #d4af37;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.dashboard-heading h2 {
+  color: #f5d76e;
+  font-size: 23px;
+  margin: 8px 0;
+}
+
+.dashboard-heading > span:last-child {
+  color: #999999;
+  font-size: 13px;
+}
+
+/* =================================
+   MANAGEMENT CARDS
+================================= */
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.gold-card {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(145deg, #222222, #191919);
+  border: 1px solid #393329;
+  border-radius: 16px;
+  padding: 25px;
+  transition: all 0.35s ease;
+  animation: cardAppear 0.7s ease both;
+}
+
+@keyframes cardAppear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.gold-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    110deg,
+    transparent,
+    rgba(245, 215, 110, 0.08),
+    transparent
+  );
+  transition: 0.7s;
+}
+
+.gold-card:hover::before {
+  left: 140%;
+}
+
+.gold-card:hover {
+  transform: translateY(-7px);
+  border-color: #d4af37;
+  box-shadow: 0 12px 30px rgba(212, 175, 55, 0.13);
+}
+
+.card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-icon {
+  width: 50px;
+  height: 50px;
+  background: rgba(212, 175, 55, 0.13);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  transition: 0.3s ease;
+}
+
+.gold-card:hover .card-icon {
+  transform: rotate(-8deg) scale(1.1);
+  background: rgba(212, 175, 55, 0.22);
+}
+
+.card-icon i {
+  color: #d4af37;
+  font-size: 22px;
+}
+
+.card-number {
+  color: #66552b;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.gold-card h3 {
+  color: #f5d76e;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.gold-card p {
+  color: #aaaaaa;
+  font-size: 13px;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+.card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  border-radius: 7px;
+  background: #d4af37;
+  color: #111111;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.card-link:hover {
+  background: #f5d76e;
+  color: #111111;
+  gap: 16px;
+}
+
+/* =================================
+   GOLD BUSINESS BANNER
+================================= */
+
+.gold-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 35px;
+  padding: 28px 30px;
+  border: 1px solid #514321;
+  border-radius: 15px;
+  background: linear-gradient(110deg, #282216, #191919);
+}
+
+.gold-banner h2 {
+  color: #f5d76e;
+  font-size: 21px;
+  margin: 10px 0;
+}
+
+.gold-banner p {
+  color: #aaaaaa;
+  font-size: 13px;
+}
+
+.banner-icon {
+  color: #d4af37;
+  font-size: 48px;
+  animation: crownFloat 3s ease-in-out infinite;
+}
+
+@keyframes crownFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+.home-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 40px;
+  padding: 20px;
+  border-top: 1px solid #383020;
+  color: #888888;
+  text-align: center;
+  font-size: 12px;
+}
+
+.home-footer i {
+  color: #d4af37;
+}
+
+.home-footer span {
+  color: #666666;
+  margin-left: 8px;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+  .home-container {
+    padding: 18px;
+  }
+
+  .welcome-section {
+    padding: 25px;
+    min-height: auto;
+  }
+
+  .welcome-section h1 {
+    font-size: 25px;
+  }
+
+  .gold-illustration {
+    width: 140px;
+    transform: scale(0.8);
+  }
+
+  .cards-container {
+    grid-template-columns: 1fr;
+  }
+
+  .gold-banner {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 520px) {
+
+  .welcome-section {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .gold-illustration {
+    align-self: center;
+    margin-top: 15px;
+  }
+
+  .welcome-section h1 {
+    font-size: 23px;
+  }
+
+  .gold-banner h2 {
+    font-size: 17px;
+  }
+
+  .banner-icon {
+    font-size: 35px;
+  }
+
+  .home-footer {
+    flex-direction: column;
+  }
+
+  .home-footer span {
+    margin-left: 0;
+  }
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  .home-container *,
+  .home-container *::before,
+  .home-container *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,177 @@
+
+/* GOLDCRAFT INVENTORY DESIGN */
+
+.inventory-container {
+  margin: 0;
+  width: 100%;
+  min-height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+  background: #111111;
+  color: #ffffff;
+}
+/* Welcome Section */
+
+.inventory-welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+  margin-bottom: 35px;
+  border: 1px solid #514321;
+  border-radius: 16px;
+  background: linear-gradient(120deg, #282216, #181818);
+}
+
+.inventory-label {
+  color: #d4af37;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.inventory-welcome h1 {
+  color: #f5d76e;
+  font-size: 29px;
+  margin: 12px 0;
+}
+
+.inventory-welcome p {
+  color: #aaaaaa;
+  font-size: 14px;
+}
+
+.inventory-main-icon {
+  width: 75px;
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(212, 175, 55, 0.13);
+  border-radius: 16px;
+}
+
+.inventory-main-icon i {
+  color: #d4af37;
+  font-size: 34px;
+}
+
+/* Section Heading */
+
+.inventory-heading {
+  margin-bottom: 22px;
+}
+
+.inventory-heading h2 {
+  color: #f5d76e;
+  font-size: 21px;
+  margin-bottom: 7px;
+}
+
+.inventory-heading p {
+  color: #999999;
+  font-size: 13px;
+}
+
+/* Inventory Cards */
+
+.inventory-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.inventory-card {
+  padding: 25px;
+  background: #1d1d1d;
+  border: 1px solid #393329;
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+.inventory-card:hover {
+  transform: translateY(-5px);
+  border-color: #d4af37;
+  box-shadow: 0 10px 25px rgba(212, 175, 55, 0.12);
+}
+
+.inventory-card-icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  background: rgba(212, 175, 55, 0.13);
+  border-radius: 12px;
+}
+
+.inventory-card-icon i {
+  color: #d4af37;
+  font-size: 22px;
+}
+
+.inventory-card h2 {
+  color: #f5d76e;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.inventory-card p {
+  color: #aaaaaa;
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 65px;
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+
+.inventory-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 15px;
+  background: #d4af37;
+  color: #111111;
+  text-decoration: none;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.inventory-link:hover {
+  background: #f5d76e;
+  color: #111111;
+}
+
+/* Footer */
+
+.inventory-footer {
+  margin-top: 40px;
+  padding: 18px;
+  border-top: 1px solid #383020;
+  text-align: center;
+  color: #888888;
+  font-size: 12px;
+}
+
+.inventory-footer i {
+  color: #d4af37;
+  margin-right: 8px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .inventory-container {
+    margin: 0;
+    width: 100%;
+    padding: 20px;
+  }
+
+  .inventory-welcome h1 {
+    font-size: 23px;
+  }
+}

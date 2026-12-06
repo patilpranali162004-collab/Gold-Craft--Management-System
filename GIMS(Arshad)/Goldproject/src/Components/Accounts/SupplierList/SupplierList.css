@@ -1,0 +1,236 @@
+
+.supplier-list-container {
+    padding: 30px;
+    min-height: 100vh;
+    background: #101010;
+    color: #f5f5f5;
+}
+
+.supplier-page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.supplier-eyebrow {
+    color: #d4af37;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.supplier-page-heading h1 {
+    color: #f5d76e;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.supplier-subtitle {
+    color: #999;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.supplier-heading-icon {
+    width: 65px;
+    height: 65px;
+    border: 1px solid #b89636;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #e5c45b;
+    font-size: 35px;
+    background: #201b0e;
+}
+
+.supplier-summary {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: linear-gradient(135deg, #242016, #171717);
+    border: 1px solid #665321;
+    border-radius: 14px;
+    padding: 22px;
+    width: 260px;
+    margin-bottom: 28px;
+}
+
+.supplier-summary-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    background: #3a3018;
+    color: #e5c45b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+}
+
+.supplier-summary p {
+    color: #aaa;
+    font-size: 13px;
+    margin: 0 0 5px;
+}
+
+.supplier-summary h2 {
+    color: #f5d76e;
+    font-size: 27px;
+    margin: 0;
+}
+
+.supplier-table-card {
+    background: #191919;
+    border: 1px solid #38312a;
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.supplier-table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.supplier-table-header h3 {
+    color: #f5d76e;
+    font-size: 20px;
+    margin: 0 0 6px;
+}
+
+.supplier-table-header p {
+    color: #999;
+    font-size: 13px;
+    margin: 0;
+}
+
+.supplier-search {
+    width: 260px;
+    padding: 11px 15px;
+    border: 1px solid #665321;
+    border-radius: 8px;
+    background: #101010;
+    color: white;
+    outline: none;
+}
+
+.supplier-search:focus {
+    border-color: #e5c45b;
+    box-shadow: 0 0 8px rgba(229, 196, 91, 0.2);
+}
+
+.supplier-search::placeholder {
+    color: #777;
+}
+
+.supplier-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.supplier-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+.supplier-table th {
+    background: #302819;
+    color: #e5c45b;
+    padding: 15px 12px;
+    text-align: left;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid #665321;
+}
+
+.supplier-table td {
+    color: #ddd;
+    padding: 15px 12px;
+    border-bottom: 1px solid #333;
+    font-size: 13px;
+}
+
+.supplier-table tbody tr {
+    transition: background 0.3s ease;
+}
+
+.supplier-table tbody tr:hover {
+    background: #292316;
+}
+
+.supplier-table .supplier-name {
+    color: #f5d76e;
+    font-weight: 600;
+}
+
+.supplier-empty,
+.supplier-message,
+.supplier-error {
+    text-align: center;
+    padding: 35px !important;
+    color: #aaa !important;
+}
+
+.supplier-error {
+    color: #ff7777 !important;
+}
+
+.supplier-table-footer {
+    color: #999;
+    font-size: 12px;
+    margin-top: 18px;
+    text-align: right;
+}
+
+@media (max-width: 768px) {
+    .supplier-list-container {
+        padding: 18px;
+    }
+
+    .supplier-page-heading h1 {
+        font-size: 23px;
+    }
+
+    .supplier-table-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .supplier-search {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .supplier-summary {
+        width: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .supplier-list-container {
+        padding: 12px;
+    }
+
+    .supplier-page-heading h1 {
+        font-size: 20px;
+    }
+
+    .supplier-heading-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 25px;
+    }
+
+    .supplier-table-card {
+        padding: 12px;
+    }
+}
